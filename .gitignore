@@ -1,0 +1,22 @@
+# Git에 포함할 파일: 소스, 테스트, 문서, 공유 설정, Maven Wrapper, package-lock.json.
+# Maven 빌드 결과와 Vite 빌드 결과·의존성은 각 프로젝트의 .gitignore에서 관리한다.
+
+# IDE와 운영체제가 생성하는 로컬 파일
+.idea/
+*.iml
+/.vscode/*
+!/.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# 실행 중 생성되는 로그
+*.log
+
+# 로컬 환경 변수와 개인용 Spring 설정
+.env
+.env.*
+!.env.example
+!.env.*.example
+/backend/src/main/resources/application-local.properties
+/backend/src/main/resources/application-local.yml
+/backend/src/main/resources/application-local.yaml
